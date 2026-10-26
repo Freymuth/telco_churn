@@ -1,0 +1,37 @@
+estrategia,tasa_exito,beneficio_neto
+Sin intervención,0.05,0.0
+Contactar a todos,0.05,-1552.2039999999988
+Modelo (prob. ≥ 0.57),0.05,5570.132000000001
+Top 10% de riesgo,0.05,3107.334
+Top 20% de riesgo,0.05,4607.862000000001
+Top 30% de riesgo,0.05,5309.328
+Sin intervención,0.1,0.0
+Contactar a todos,0.1,3940.5920000000024
+Modelo (prob. ≥ 0.57),0.1,13475.264000000003
+Top 10% de riesgo,0.1,6919.668
+Top 20% de riesgo,0.1,10625.724000000002
+Top 30% de riesgo,0.1,12733.656
+Sin intervención,0.2,0.0
+Contactar a todos,0.2,14926.184000000005
+Modelo (prob. ≥ 0.57),0.2,29285.528000000006
+Top 10% de riesgo,0.2,14544.336
+Top 20% de riesgo,0.2,22661.448000000004
+Top 30% de riesgo,0.2,27582.312
+Sin intervención,0.3,0.0
+Contactar a todos,0.3,25911.776000000005
+Modelo (prob. ≥ 0.57),0.3,45095.792
+Top 10% de riesgo,0.3,22169.003999999997
+Top 20% de riesgo,0.3,34697.172
+Top 30% de riesgo,0.3,42430.968
+Sin intervención,0.4,0.0
+Contactar a todos,0.4,36897.36800000001
+Modelo (prob. ≥ 0.57),0.4,60906.05600000001
+Top 10% de riesgo,0.4,29793.672
+Top 20% de riesgo,0.4,46732.89600000001
+Top 30% de riesgo,0.4,57279.624
+Sin intervención,0.5,0.0
+Contactar a todos,0.5,47882.96000000001
+Modelo (prob. ≥ 0.57),0.5,76716.32
+Top 10% de riesgo,0.5,37418.34
+Top 20% de riesgo,0.5,58768.62
+Top 30% de riesgo,0.5,72128.28
