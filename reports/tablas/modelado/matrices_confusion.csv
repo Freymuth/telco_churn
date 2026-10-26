@@ -1,0 +1,5 @@
+modelo,escenario,verdadero_negativo,falso_positivo,falso_negativo,verdadero_positivo
+RegresionLogistica,umbral_0_50,747,288,81,293
+RegresionLogistica,umbral_ajustado_cv,817,218,112,262
+RandomForest,umbral_0_50,768,267,79,295
+RandomForest,umbral_ajustado_cv,836,199,106,268

@@ -1,0 +1,34 @@
+{
+  "modelo_final": "RandomForest",
+  "criterio_eleccion": "mayor average_precision fuera de fold en train",
+  "umbrales": {
+    "RegresionLogistica": 0.6118838306130996,
+    "RandomForest": 0.5693469961134471
+  },
+  "recall_minimo": 0.7,
+  "predictores": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "average_precision_oof": {
+    "RegresionLogistica": 0.6569098660032955,
+    "RandomForest": 0.6578688682691445
+  }
+}
