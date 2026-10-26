@@ -1,0 +1,70 @@
+# Configuración central del proyecto.
+# Todas las rutas son relativas a la raíz del proyecto.
+
+proyecto:
+  nombre: "Predicción de abandono de clientes Telco"
+  asignatura: "MLY1101 Machine Learning"
+
+rutas:
+  raw: data/raw/Telco_Customer_Churn_Dataset.csv
+  limpio: data/interim/telco_limpio.csv
+  train: data/processed/train.csv
+  test: data/processed/test.csv
+  modelos: models
+  imagenes: images
+  tablas: reports/tablas
+
+datos:
+  id: customerID
+  objetivo: ChurnValue          # 0 = permanece, 1 = abandona
+  objetivo_original: Churn
+  numericas: [tenure, MonthlyCharges, TotalCharges]
+  categoricas:
+    - gender
+    - SeniorCitizen
+    - Partner
+    - Dependents
+    - PhoneService
+    - MultipleLines
+    - InternetService
+    - OnlineSecurity
+    - OnlineBackup
+    - DeviceProtection
+    - TechSupport
+    - StreamingTV
+    - StreamingMovies
+    - Contract
+    - PaperlessBilling
+    - PaymentMethod
+
+division:
+  test_size: 0.20
+  random_state: 42
+
+supervisado:
+  cv_folds: 5
+  recall_minimo: 0.70            # meta de negocio para elegir el umbral
+  scoring_busqueda: average_precision   # métrica para elegir hiperparámetros (clase minoritaria)
+  rejillas:                      # búsqueda de hiperparámetros dentro de CV (solo train)
+    RegresionLogistica:
+      C: [0.01, 0.1, 1, 10]
+    RandomForest:
+      n_estimators: [300]
+      max_depth: [6, 10, null]
+      min_samples_leaf: [3, 5, 10, 20]
+
+segmentacion:
+  k_min: 2
+  k_max: 8
+  k_final: 3                     # justificado en notebooks/05 y en el informe
+  n_init: 20
+  semillas_estabilidad: [1, 7, 21, 42, 99]
+
+negocio:
+  # SUPUESTOS ILUSTRATIVOS: no vienen del dataset. Deben validarse con el área de retención.
+  costo_contacto: 5              # costo (USD) de contactar a un cliente
+  tasa_exito_retencion: 0.30     # fracción de clientes contactados que aceptan la oferta (si iban a abandonar, se retienen)
+  descuento_oferta: 0.20         # descuento de la oferta de retención (lo reciben todos los que aceptan, incluso los que no iban a irse)
+  meses_valor: 12                # horizonte para valorar ingresos (cargo mensual x meses)
+  tasas_sensibilidad: [0.05, 0.10, 0.20, 0.30, 0.40, 0.50]
+  porcentajes_top: [0.10, 0.20, 0.30]
