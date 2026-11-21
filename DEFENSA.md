@@ -44,17 +44,19 @@
 
 **¿Por qué no basta el accuracy?** Con 26,5 % de abandono, predecir siempre «permanece» da 73,5 % de accuracy y recall 0. Por eso usamos recall, precisión, F1, ROC-AUC y average precision.
 
+La [guía de defensa de la Evaluación 3](DEFENSA_EP3.md) contiene el guion actualizado y las preguntas sobre ensambles y validación anidada.
+
 **¿Qué es el umbral y por qué 0,569?** Es la probabilidad desde la cual marcamos «abandona». Buscamos la mayor precisión con **recall ≥ 70 %** usando predicciones fuera de fold; así no hacemos trampa con el test.
 
 **Expliquen la matriz de confusión.** RF: 836 VN, 199 FP, 106 FN, 268 VP. Los FP reciben una oferta que quizá no necesitaban; los FN son clientes que se pierden sin aviso.
 
 **¿ROC-AUC vs average precision?** ROC-AUC: probabilidad de que un abandonador reciba más riesgo que un no abandonador (0,844). Average precision resume la curva precisión-recall y es más exigente con clases desbalanceadas (0,650 vs 0,265 al azar).
 
-**¿Cuál modelo eligieron y por qué?** Random Forest, por average precision fuera de fold (0,658 vs 0,657, casi empate) y mejores métricas en test. La diferencia es pequeña; la regresión logística es más explicable.
+**¿Cuál modelo eligieron y por qué?** Random Forest, por average precision fuera de fold en entrenamiento (0,658 vs 0,657). La evaluación posterior en test obtuvo average precision de 0,650 para Random Forest y 0,633 para la regresión logística.
 
 **¿Por qué `MonthlyCharges` tiene coeficiente negativo si los que se van pagan más?** Multicolinealidad: el cargo depende de los servicios y la antigüedad; controlando por ellos, el efecto marginal cambia. Los coeficientes no se leen aislados ni como causalidad.
 
-**¿Hay sobreajuste?** Se vigila con CV en train y evaluación en test: ROC-AUC OOF 0,847 vs test 0,844, sin brecha relevante. Además `min_samples_leaf = 20` regulariza el RF.
+**¿Hay señales de sobreajuste?** El ROC-AUC fue 0,847 en las predicciones fuera de fold y 0,844 en test. Los hiperparámetros ya se habían elegido con todo train, por lo que el resultado fuera de fold puede ser optimista. `min_samples_leaf = 20` limita la complejidad de los árboles.
 
 ### K-Means
 **¿Por qué k = 3?** Silhouette de k = 2 y k = 3 casi iguales (0,251 vs 0,249), codo en k = 3 y valor de negocio: con k = 2 solo se separa «sin internet»; con k = 3 el resto se divide en grupos con 16 % y 44 % de abandono. Davies-Bouldin favorece a k = 2; lo reconocemos.
@@ -68,7 +70,7 @@
 ### Negocio, ética y limitaciones
 **¿Qué recomendarían?** Reforzar los primeros 6 meses, incentivar contrato anual, revisar fibra óptica, ofrecer soporte técnico de prueba y promover débito automático. Siempre validando con A/B porque son asociaciones.
 
-**¿Los USD son reales?** No: son supuestos ilustrativos (contacto USD 5, 30 % de aceptación, 20 % de descuento, 12 meses). Lo robusto es el orden: modelo > contactar a todos > no hacer nada, y que focalizar protege si la campaña es poco efectiva.
+**¿De dónde salen los USD?** La simulación supone USD 5 por contacto, 30 % de aceptación, 20 % de descuento y un horizonte de 12 meses. Con 5 % de aceptación, contactar a todos arroja una pérdida simulada de USD 1.552, mientras que focalizar con Random Forest arroja un beneficio simulado de USD 5.570.
 
 **¿Qué riesgos éticos hay?** Los adultos mayores reciben más alertas (59 % vs 28 %) y más falsos positivos (41 % vs 16 %). Por eso la salida es una priorización con revisión humana, y se recomienda evaluar umbrales por grupo.
 

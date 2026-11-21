@@ -117,6 +117,8 @@ Gráficos: `images/01` a `09`.
 | **Umbral** | Se maximiza la precisión sujeto a **recall ≥ 70 %**, usando predicciones fuera de fold en train (no se usa test). |
 | **Modelo final** | Elegido por average precision fuera de fold (RF 0,658 vs RL 0,657: **casi empate**). |
 
+Los hiperparámetros se seleccionaron con todo el conjunto de entrenamiento antes de calcular las predicciones fuera de fold. Estas predicciones sirven para seleccionar el umbral, pero sus métricas pueden ser optimistas. Una validación cruzada anidada permitiría estimar también el efecto de la búsqueda de hiperparámetros sin usar el conjunto de prueba para decidir.
+
 **Resultados en test (evaluación única)**
 
 | Modelo | Umbral | Accuracy | Precisión | Recall | F1 | ROC-AUC | Avg. precision |

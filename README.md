@@ -1,11 +1,14 @@
 # Predicción y segmentación del abandono de clientes (Telco)
 
-**Asignatura:** MLY1101 Machine Learning · **Evaluación Parcial N°2** · **Caso A:** Telco Customer Churn
-**Integrantes:** Fernando Carter · _(agregar a los demás integrantes del grupo)_
-**Metodología:** CRISP-DM
+**Asignatura** MLY1101 Machine Learning · **Evaluación Parcial 3** · **Caso A** Telco Customer Churn
 
-> 📄 **Informe técnico completo:** [`reports/informe_tecnico.md`](reports/informe_tecnico.md)
-> 🎤 **Guía para la defensa:** [`DEFENSA.md`](DEFENSA.md)
+**Metodología** CRISP-DM
+
+- [Informe técnico y resumen ejecutivo de EP3](INFORME_EP3.md)
+- [Notebook integral de EP3](notebooks/EP3_Telco_Churn.ipynb)
+- [Guion de diez minutos y preguntas cruzadas](DEFENSA_EP3.md)
+
+El informe EP3 documenta la comparación de modelos, validación anidada, selección, campaña, equidad y evidencia por indicador de la pauta. Para reproducir la entrega, ejecutar todas las celdas del notebook o usar `python -m src.ep3` después de instalar las dependencias. Las secciones siguientes documentan el punto de partida de la Evaluación 2.
 
 ## Problema de negocio
 
@@ -20,7 +23,7 @@ Una empresa de telecomunicaciones pierde clientes cada periodo (26,5 % de abando
 5. Interpretar las métricas y traducirlas en recomendaciones de negocio.
 6. Evaluar aspectos éticos y de equidad, y entregar una solución reproducible.
 
-## KPIs
+## KPIs históricos de la Evaluación 2
 
 | KPI | Meta | Resultado (test) |
 |---|---|---|
@@ -35,7 +38,7 @@ Una empresa de telecomunicaciones pierde clientes cada periodo (26,5 % de abando
 
 `data/raw/Telco_Customer_Churn_Dataset.csv`: 7.043 clientes × 21 columnas (conjunto público Telco Customer Churn de IBM, entregado por la asignatura). Diccionario en `reports/diccionario_datos.md`.
 
-## Resultados principales
+## Resultados históricos de la Evaluación 2
 
 - **Random Forest** (ajustado con `GridSearchCV`): ROC-AUC 0,844; con umbral 0,569 detecta **71,7 %** de los abandonos con precisión **57,4 %**. La regresión logística queda muy cerca (ROC-AUC 0,842).
 - **K-Means (k = 3)** separa 3 segmentos estables con abandono de **7 %, 16 % y 44 %**; el de mayor riesgo son clientes nuevos con contrato mensual.
@@ -74,9 +77,10 @@ python -m venv .venv
 .venv\Scripts\activate            # Windows  (Linux/Mac: source .venv/bin/activate)
 pip install -r requirements.txt
 
-python -m src.run_all             # reconstruye datos, modelos, tablas e imágenes (≈ 3 min)
-python -m src.predict --demo      # predice 3 clientes de ejemplo
-jupyter notebook                  # abrir notebooks/01 … 06 en orden
+python -m src.ep3                 # reproduce la Evaluación 3
+jupyter notebook                  # abrir notebooks/EP3_Telco_Churn.ipynb
+python -m src.run_all             # reproduce la Evaluación 2
+python -m src.predict --demo      # demostración histórica con el Random Forest de EP2
 ```
 
 Predicción con datos propios:
