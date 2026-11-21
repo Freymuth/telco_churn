@@ -1,0 +1,39 @@
+rank_test_score,mean_test_score,std_test_score,params,modelo
+1,0.66033947,0.01083046,"{""clasificador__C"": 1, ""clasificador__class_weight"": null}",RegresionLogistica
+2,0.65986591,0.01079838,"{""clasificador__C"": 0.3, ""clasificador__class_weight"": null}",RegresionLogistica
+3,0.65908242,0.01116800,"{""clasificador__C"": 10, ""clasificador__class_weight"": null}",RegresionLogistica
+4,0.65840929,0.01003158,"{""clasificador__C"": 0.03, ""clasificador__class_weight"": null}",RegresionLogistica
+5,0.65775336,0.01226655,"{""clasificador__C"": 1, ""clasificador__class_weight"": ""balanced""}",RegresionLogistica
+6,0.65748391,0.01206488,"{""clasificador__C"": 0.3, ""clasificador__class_weight"": ""balanced""}",RegresionLogistica
+7,0.65732183,0.01095232,"{""clasificador__C"": 0.03, ""clasificador__class_weight"": ""balanced""}",RegresionLogistica
+8,0.65690713,0.01231510,"{""clasificador__C"": 10, ""clasificador__class_weight"": ""balanced""}",RegresionLogistica
+1,0.63484935,0.01670943,"{""clasificador__max_depth"": null, ""clasificador__min_samples_leaf"": 50}",ArbolDecision
+1,0.63484935,0.01670943,"{""clasificador__max_depth"": 10, ""clasificador__min_samples_leaf"": 50}",ArbolDecision
+3,0.63203249,0.01963359,"{""clasificador__max_depth"": 6, ""clasificador__min_samples_leaf"": 50}",ArbolDecision
+4,0.62238692,0.02703072,"{""clasificador__max_depth"": 6, ""clasificador__min_samples_leaf"": 20}",ArbolDecision
+5,0.60266622,0.01924746,"{""clasificador__max_depth"": 6, ""clasificador__min_samples_leaf"": 1}",ArbolDecision
+6,0.59948313,0.01683964,"{""clasificador__max_depth"": 4, ""clasificador__min_samples_leaf"": 50}",ArbolDecision
+7,0.59932182,0.01692381,"{""clasificador__max_depth"": 4, ""clasificador__min_samples_leaf"": 20}",ArbolDecision
+8,0.59698262,0.01430075,"{""clasificador__max_depth"": 4, ""clasificador__min_samples_leaf"": 1}",ArbolDecision
+9,0.59441715,0.01606655,"{""clasificador__max_depth"": 10, ""clasificador__min_samples_leaf"": 20}",ArbolDecision
+10,0.59439226,0.01634549,"{""clasificador__max_depth"": null, ""clasificador__min_samples_leaf"": 20}",ArbolDecision
+11,0.45966323,0.02162348,"{""clasificador__max_depth"": 10, ""clasificador__min_samples_leaf"": 1}",ArbolDecision
+12,0.38167705,0.00701963,"{""clasificador__max_depth"": null, ""clasificador__min_samples_leaf"": 1}",ArbolDecision
+1,0.66553500,0.01009208,"{""clasificador__max_depth"": 8, ""clasificador__min_samples_leaf"": 12}",RandomForest
+2,0.66349825,0.01175728,"{""clasificador__max_depth"": null, ""clasificador__min_samples_leaf"": 12}",RandomForest
+3,0.66137018,0.01291395,"{""clasificador__max_depth"": null, ""clasificador__min_samples_leaf"": 30}",RandomForest
+4,0.66072842,0.01269620,"{""clasificador__max_depth"": 8, ""clasificador__min_samples_leaf"": 30}",RandomForest
+5,0.65841582,0.01266900,"{""clasificador__max_depth"": 8, ""clasificador__min_samples_leaf"": 1}",RandomForest
+6,0.60333203,0.00775439,"{""clasificador__max_depth"": null, ""clasificador__min_samples_leaf"": 1}",RandomForest
+1,0.66512366,0.00917731,"{""clasificador__l2_regularization"": 2, ""clasificador__max_iter"": 100, ""clasificador__max_leaf_nodes"": 7}",HistGradientBoosting
+2,0.65994901,0.00835700,"{""clasificador__l2_regularization"": 0, ""clasificador__max_iter"": 100, ""clasificador__max_leaf_nodes"": 7}",HistGradientBoosting
+3,0.65780649,0.00686195,"{""clasificador__l2_regularization"": 2, ""clasificador__max_iter"": 200, ""clasificador__max_leaf_nodes"": 7}",HistGradientBoosting
+4,0.65250602,0.00686204,"{""clasificador__l2_regularization"": 0, ""clasificador__max_iter"": 200, ""clasificador__max_leaf_nodes"": 7}",HistGradientBoosting
+5,0.65081894,0.00616772,"{""clasificador__l2_regularization"": 2, ""clasificador__max_iter"": 100, ""clasificador__max_leaf_nodes"": 15}",HistGradientBoosting
+6,0.64612996,0.00839113,"{""clasificador__l2_regularization"": 0, ""clasificador__max_iter"": 100, ""clasificador__max_leaf_nodes"": 15}",HistGradientBoosting
+7,0.63873173,0.00815728,"{""clasificador__l2_regularization"": 2, ""clasificador__max_iter"": 100, ""clasificador__max_leaf_nodes"": 31}",HistGradientBoosting
+8,0.63719720,0.00204919,"{""clasificador__l2_regularization"": 2, ""clasificador__max_iter"": 200, ""clasificador__max_leaf_nodes"": 15}",HistGradientBoosting
+9,0.62987163,0.00081613,"{""clasificador__l2_regularization"": 0, ""clasificador__max_iter"": 200, ""clasificador__max_leaf_nodes"": 15}",HistGradientBoosting
+10,0.62840316,0.00491538,"{""clasificador__l2_regularization"": 0, ""clasificador__max_iter"": 100, ""clasificador__max_leaf_nodes"": 31}",HistGradientBoosting
+11,0.62291985,0.00287622,"{""clasificador__l2_regularization"": 2, ""clasificador__max_iter"": 200, ""clasificador__max_leaf_nodes"": 31}",HistGradientBoosting
+12,0.61142253,0.00341474,"{""clasificador__l2_regularization"": 0, ""clasificador__max_iter"": 200, ""clasificador__max_leaf_nodes"": 31}",HistGradientBoosting

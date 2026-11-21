@@ -1,0 +1,30 @@
+{
+  "modelo": "RandomForest",
+  "umbral": 0.3616998845973777,
+  "predictores": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod"
+  ],
+  "hiperparametros": {
+    "max_depth": 8,
+    "min_samples_leaf": 12
+  },
+  "criterion": "Precisión OOF >= 0.53 a recall OOF >= 0.70, luego mayor AP media externa"
+}
